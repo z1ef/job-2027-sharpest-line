@@ -2,7 +2,7 @@
 """Your Job in 2027: The Sharpest Line.
 
 Writes one single-sentence prediction about what AI does to frontend
-engineering work by 2027 to /output/entry.txt.
+engineering work by 2027, and drops it into /output/entry.txt.
 
 Line (138 chars, one sentence, valid UTF-8):
 By 2027, frontend engineers don't write CSS — they argue with an AI that
